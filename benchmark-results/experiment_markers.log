@@ -1,0 +1,29 @@
+A_T0 16:27:21 MOCK_ERROR_RATE=0.2 (bắt đầu up -d)
+A_T0b 16:27:22 up -d xong
+D_T0 16:28:51 docker pause k5-day14-observability-agent-1
+D_END 16:30:28 docker unpause agent-1
+A_END 16:30:28 MOCK_ERROR_RATE=0.01 (.env = .env.example)
+B_T0 16:34:17 MOCK_SLOW_RATE=0.3
+p50/p95/p99/avg (1m): [0.207] [1.91] [1.982] [0.607]
+B_END 16:36:59 MOCK_SLOW_RATE=0.03
+LOAD10 16:37:02 tải nền đổi từ 30 xuống 10 user
+16:38:00 alerts=none cost/h=[1.789] ask/s=[5.224]
+E_T0 16:38:27 AGENT_VERSION=v1
+== E (v1) lúc 16:40:08
+agent_info:            v1=2.0
+retrieval hit ratio 1m: no data
+retrieval rate 1m:     no data
+tokens/s 1m:           input=215.455, output=117.327
+error rate 1m:         0.006
+p95 1m:                0.199
+alerts:                none
+v1 | Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic.
+E_END 16:40:40 AGENT_VERSION=v2 (.env = .env.example)
+C_T0 16:46:01 LLM_MODEL=mock-llm-large (tải nền 10 user, cost trước đó $0.851/h)
+cost/h 5m: [('', 6.71)]  | cost/h 1m: [('', 12.177)] | llm p95 by model 1m: [('mock-llm-large', 0.497)]
+C đo lúc 16:49:10: ok LLM calls/s 1m (large) = [5.2727]
+  cost/request (large, 1m) = [0.0006]
+  so sánh small (cửa sổ 16:41-16:45:50): calls/s = [6.1234]  cost/request = [0.0]
+C_END 16:49:10 LLM_MODEL=mock-llm-small (.env = .env.example)
+cost/request large (1m @16:49:05): [0.0006390496575342479]
+cost/request small (4m @16:45:50): [3.8258756080611766e-05]

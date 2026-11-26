@@ -112,6 +112,15 @@ KNOWLEDGE_BASE: list[tuple[list[str], str]] = [
     (["cloud run", "serverless", "railway", "render"],
      "Cloud Run, Railway, Render là nền tảng chạy container managed: tự scale, tự cấp HTTPS, "
      "bạn chỉ cần cung cấp image và biến môi trường."),
+    # Exercise 7.3 — bổ sung tài liệu cho 2 câu v2 trả lời sai (scaling-03, security-02)
+    (["hpa", "kubernetes", "autoscal"],
+     "Kubernetes HPA (Horizontal Pod Autoscaler) tự tăng hoặc giảm số pod dựa trên chỉ số đo được: "
+     "CPU, memory, hoặc custom metrics như số request mỗi giây hay độ dài hàng đợi. HPA so giá trị "
+     "hiện tại với mức target để tính ra số replica cần chạy."),
+    (["jwt"],
+     "JWT là một token có chữ ký số, bên trong chứa thông tin người dùng và thời điểm hết hạn (exp); "
+     "server chỉ cần kiểm tra chữ ký là tin được token mà không phải tra database. API key là một "
+     "chuỗi bí mật cố định, không tự hết hạn, muốn thu hồi thì phải đổi key."),
 ]
 
 # Agent v1 không có retrieval → chỉ "biết" vài câu chung chung như mock cũ
